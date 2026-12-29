@@ -1,0 +1,23 @@
+{
+  "v": 1,
+  "updatedAt": 1798512904440,
+  "devices": {
+    "29321bf0-9488-49c2-b9e5-de1518ce1417": {
+      "lastSeen": 1798512904277
+    }
+  },
+  "problems": {},
+  "achievements": {},
+  "sheets": {},
+  "days": [],
+  "bests": {
+    "longestStreak": 0,
+    "pushes": 0
+  },
+  "identity": {
+    "installId": "af51eb62-585e-4595-8e4a-8617d81875cc",
+    "at": 1798512604288,
+    "name": "sunnyrishy",
+    "nameAt": 1798512670340
+  }
+}
