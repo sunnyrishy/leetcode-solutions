@@ -1,18 +1,44 @@
 {
   "v": 1,
-  "updatedAt": 1798512967486,
+  "updatedAt": 1798513028137,
   "devices": {
     "29321bf0-9488-49c2-b9e5-de1518ce1417": {
-      "lastSeen": 1798512967331
+      "lastSeen": 1798513027942
     }
   },
-  "problems": {},
-  "achievements": {},
+  "problems": {
+    "561": {
+      "attempts": 1,
+      "bestMemory": "31.7 MB (Beats 97%)",
+      "bestRuntime": "9 ms (Beats 90%)",
+      "date": "2026-12-29",
+      "difficulty": "Easy",
+      "firstSolvedOn": "2026-12-29",
+      "folderName": "0561-Array-Partition",
+      "language": "C++",
+      "number": 561,
+      "slug": "array-partition",
+      "solutionCount": 1,
+      "tags": [
+        "Array",
+        "Greedy",
+        "Sorting",
+        "Counting Sort"
+      ],
+      "title": "Array Partition",
+      "at": 1798513027942
+    }
+  },
+  "achievements": {
+    "first_blood": 1798512975726
+  },
   "sheets": {},
-  "days": [],
+  "days": [
+    "2026-12-29"
+  ],
   "bests": {
-    "longestStreak": 0,
-    "pushes": 0
+    "longestStreak": 1,
+    "pushes": 1
   },
   "identity": {
     "installId": "af51eb62-585e-4595-8e4a-8617d81875cc",
