@@ -1,9 +1,9 @@
 {
   "v": 1,
-  "updatedAt": 1798821846065,
+  "updatedAt": 1798821904437,
   "devices": {
     "29321bf0-9488-49c2-b9e5-de1518ce1417": {
-      "lastSeen": 1798821845831
+      "lastSeen": 1798821904265
     }
   },
   "problems": {
@@ -25,7 +25,7 @@
         "Dynamic Programming"
       ],
       "title": "Maximum Subarray",
-      "at": 1798821845831
+      "at": 1798821904265
     },
     "169": {
       "attempts": 1,
@@ -48,7 +48,29 @@
         "Boyer–Moore Majority Vote Algorithm"
       ],
       "title": "Majority Element",
-      "at": 1798821845831
+      "at": 1798821904265
+    },
+    "229": {
+      "attempts": 2,
+      "bestMemory": "26.6 MB (Beats 18%)",
+      "bestRuntime": "11 ms (Beats 17%)",
+      "date": "2027-01-01",
+      "difficulty": "Medium",
+      "firstSolvedOn": "2027-01-01",
+      "folderName": "0229-Majority-Element-II",
+      "language": "C++",
+      "number": 229,
+      "slug": "majority-element-ii",
+      "solutionCount": 1,
+      "tags": [
+        "Array",
+        "Hash Table",
+        "Sorting",
+        "Counting",
+        "Boyer–Moore Majority Vote Algorithm"
+      ],
+      "title": "Majority Element II",
+      "at": 1798821904265
     },
     "561": {
       "attempts": 2,
@@ -69,7 +91,7 @@
         "Counting Sort"
       ],
       "title": "Array Partition",
-      "at": 1798821845831
+      "at": 1798821904265
     },
     "682": {
       "attempts": 1,
@@ -89,7 +111,7 @@
         "Simulation"
       ],
       "title": "Baseball Game",
-      "at": 1798821845831
+      "at": 1798821904265
     }
   },
   "achievements": {
@@ -104,7 +126,7 @@
   ],
   "bests": {
     "longestStreak": 1,
-    "pushes": 5
+    "pushes": 6
   },
   "identity": {
     "installId": "af51eb62-585e-4595-8e4a-8617d81875cc",
