@@ -2,7 +2,7 @@
 
 # 229. Majority Element II
 
-![Difficulty](https://img.shields.io/badge/DIFFICULTY-Medium-ffa116?style=for-the-badge&labelColor=1a1a2e)  ![Language](https://img.shields.io/badge/LANGUAGE-C%2B%2B-6c5ce7?style=for-the-badge&labelColor=1a1a2e)  ![Solutions](https://img.shields.io/badge/SOLUTIONS-2-6c5ce7?style=for-the-badge&labelColor=1a1a2e)  ![Date](https://img.shields.io/badge/DATE-2027--01--01-605d5d?style=for-the-badge&labelColor=1a1a2e)
+![Difficulty](https://img.shields.io/badge/DIFFICULTY-Medium-ffa116?style=for-the-badge&labelColor=1a1a2e)  ![Language](https://img.shields.io/badge/LANGUAGE-C%2B%2B-6c5ce7?style=for-the-badge&labelColor=1a1a2e)  ![Solutions](https://img.shields.io/badge/SOLUTIONS-3-6c5ce7?style=for-the-badge&labelColor=1a1a2e)  ![Date](https://img.shields.io/badge/DATE-2027--01--01-605d5d?style=for-the-badge&labelColor=1a1a2e)
 
 [![View on LeetCode](https://img.shields.io/badge/View%20on-LeetCode-ffa116?style=flat-square&logo=leetcode&logoColor=ffa116)](https://leetcode.com/problems/majority-element-ii/)
 
@@ -15,18 +15,20 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="panel-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="panel-light.svg">
-  <img alt="Topics: Array, Hash Table, Sorting, Counting, Boyer–Moore Majority Vote Algorithm — best runtime 11 ms (Beats 17%), best memory 26.4 MB (Beats 26%)" src="panel-dark.svg">
+  <img alt="Topics: Array, Hash Table, Sorting, Counting, Boyer–Moore Majority Vote Algorithm — best runtime 0 ms (Beats 100%), best memory 23.7 MB (Beats 77%)" src="panel-dark.svg">
 </picture>
 
 </div>
+
+> **New personal best** — Runtime improved on this submission.
 
 ### HOW IT WENT
 
 | | |
 |:--|:--|
-| **Attempts** | 3 before accepted |
-| **Time to solve** | 5 min |
-| **Verdicts** | ❌ Wrong Answer → ✅ Accepted → ✅ Accepted |
+| **Attempts** | 4 before accepted |
+| **Time to solve** | 19 min |
+| **Verdicts** | ❌ Wrong Answer → ✅ Accepted → ✅ Accepted → ✅ Accepted |
 
 ---
 
@@ -36,12 +38,13 @@ _No notes yet._
 
 ---
 
-### SOLUTIONS (2)
+### SOLUTIONS (3)
 
 | # | File | Language | Date |
 |:-:|------|:--------:|:----:|
 | 1 | [sol1.cpp](./sol1.cpp) | `C++` | 2027-01-01 |
-| 2 | [sol2.cpp](./sol2.cpp) | `C++` | 2027-01-01 ← **latest** |
+| 2 | [sol2.cpp](./sol2.cpp) | `C++` | 2027-01-01 |
+| 3 | [sol3.cpp](./sol3.cpp) | `C++` | 2027-01-01 ← **latest** |
 
 ---
 
