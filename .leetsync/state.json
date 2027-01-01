@@ -1,9 +1,9 @@
 {
   "v": 1,
-  "updatedAt": 1798821305963,
+  "updatedAt": 1798821604455,
   "devices": {
     "29321bf0-9488-49c2-b9e5-de1518ce1417": {
-      "lastSeen": 1798821304259
+      "lastSeen": 1798821604268
     }
   },
   "problems": {
@@ -25,7 +25,7 @@
         "Dynamic Programming"
       ],
       "title": "Maximum Subarray",
-      "at": 1798821304259
+      "at": 1798821604268
     },
     "169": {
       "attempts": 1,
@@ -48,7 +48,7 @@
         "Boyer–Moore Majority Vote Algorithm"
       ],
       "title": "Majority Element",
-      "at": 1798821304259
+      "at": 1798821604268
     },
     "561": {
       "attempts": 2,
@@ -69,7 +69,7 @@
         "Counting Sort"
       ],
       "title": "Array Partition",
-      "at": 1798821304259
+      "at": 1798821604268
     },
     "682": {
       "attempts": 1,
@@ -89,7 +89,7 @@
         "Simulation"
       ],
       "title": "Baseball Game",
-      "at": 1798821304259
+      "at": 1798821604268
     }
   },
   "achievements": {
