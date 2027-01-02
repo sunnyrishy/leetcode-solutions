@@ -1,9 +1,9 @@
 {
   "v": 1,
-  "updatedAt": 1798858450733,
+  "updatedAt": 1798858504458,
   "devices": {
     "29321bf0-9488-49c2-b9e5-de1518ce1417": {
-      "lastSeen": 1798858450551
+      "lastSeen": 1798858504297
     }
   },
   "problems": {
@@ -25,7 +25,29 @@
         "Dynamic Programming"
       ],
       "title": "Maximum Subarray",
-      "at": 1798858450551
+      "at": 1798858504297
+    },
+    "75": {
+      "attempts": 1,
+      "bestMemory": "11.6 MB (Beats 40%)",
+      "bestRuntime": "2 ms (Beats 1%)",
+      "date": "2027-01-02",
+      "difficulty": "Medium",
+      "firstSolvedOn": "2027-01-02",
+      "folderName": "0075-Sort-Colors",
+      "language": "C++",
+      "number": 75,
+      "slug": "sort-colors",
+      "solutionCount": 1,
+      "tags": [
+        "Array",
+        "Two Pointers",
+        "Sorting",
+        "Quicksort",
+        "Bubble Sort"
+      ],
+      "title": "Sort Colors",
+      "at": 1798858504297
     },
     "152": {
       "attempts": 1,
@@ -44,7 +66,7 @@
         "Dynamic Programming"
       ],
       "title": "Maximum Product Subarray",
-      "at": 1798858450551
+      "at": 1798858504297
     },
     "169": {
       "attempts": 1,
@@ -67,7 +89,7 @@
         "Boyer–Moore Majority Vote Algorithm"
       ],
       "title": "Majority Element",
-      "at": 1798858450551
+      "at": 1798858504297
     },
     "229": {
       "attempts": 4,
@@ -89,7 +111,7 @@
         "Boyer–Moore Majority Vote Algorithm"
       ],
       "title": "Majority Element II",
-      "at": 1798858450551
+      "at": 1798858504297
     },
     "561": {
       "attempts": 2,
@@ -110,7 +132,7 @@
         "Counting Sort"
       ],
       "title": "Array Partition",
-      "at": 1798858450551
+      "at": 1798858504297
     },
     "682": {
       "attempts": 1,
@@ -130,7 +152,7 @@
         "Simulation"
       ],
       "title": "Baseball Game",
-      "at": 1798858450551
+      "at": 1798858504297
     }
   },
   "achievements": {
@@ -141,11 +163,12 @@
   "sheets": {},
   "days": [
     "2026-12-29",
-    "2027-01-01"
+    "2027-01-01",
+    "2027-01-02"
   ],
   "bests": {
-    "longestStreak": 1,
-    "pushes": 9
+    "longestStreak": 2,
+    "pushes": 10
   },
   "identity": {
     "installId": "af51eb62-585e-4595-8e4a-8617d81875cc",
