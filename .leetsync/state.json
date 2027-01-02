@@ -1,9 +1,9 @@
 {
   "v": 1,
-  "updatedAt": 1798909207828,
+  "updatedAt": 1798909504916,
   "devices": {
     "29321bf0-9488-49c2-b9e5-de1518ce1417": {
-      "lastSeen": 1798909207038
+      "lastSeen": 1798909504341
     }
   },
   "problems": {
@@ -25,7 +25,7 @@
         "Dynamic Programming"
       ],
       "title": "Maximum Subarray",
-      "at": 1798909207038
+      "at": 1798909504341
     },
     "75": {
       "attempts": 1,
@@ -47,7 +47,7 @@
         "Bubble Sort"
       ],
       "title": "Sort Colors",
-      "at": 1798909207038
+      "at": 1798909504341
     },
     "152": {
       "attempts": 1,
@@ -66,7 +66,7 @@
         "Dynamic Programming"
       ],
       "title": "Maximum Product Subarray",
-      "at": 1798909207038
+      "at": 1798909504341
     },
     "169": {
       "attempts": 1,
@@ -89,7 +89,7 @@
         "Boyer–Moore Majority Vote Algorithm"
       ],
       "title": "Majority Element",
-      "at": 1798909207038
+      "at": 1798909504341
     },
     "229": {
       "attempts": 4,
@@ -111,7 +111,7 @@
         "Boyer–Moore Majority Vote Algorithm"
       ],
       "title": "Majority Element II",
-      "at": 1798909207038
+      "at": 1798909504341
     },
     "561": {
       "attempts": 2,
@@ -132,7 +132,7 @@
         "Counting Sort"
       ],
       "title": "Array Partition",
-      "at": 1798909207038
+      "at": 1798909504341
     },
     "682": {
       "attempts": 1,
@@ -152,7 +152,7 @@
         "Simulation"
       ],
       "title": "Baseball Game",
-      "at": 1798909207038
+      "at": 1798909504341
     }
   },
   "achievements": {
